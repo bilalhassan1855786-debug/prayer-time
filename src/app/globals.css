@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Amiri:wght@400;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: #060612;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#6C63FF, #C4A45A); border-radius: 2px; }
+
+.gradient-text {
+  background: linear-gradient(135deg, #C4A45A, #F0D080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-purple {
+  background: linear-gradient(135deg, #6C63FF, #00D4FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glass {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  backdrop-filter: blur(20px);
+}
+
+.glass-gold {
+  background: rgba(196,164,90,0.06);
+  border: 1px solid rgba(196,164,90,0.2);
+  backdrop-filter: blur(20px);
+}
+
+.glass-active {
+  background: linear-gradient(135deg, rgba(108,99,255,0.15), rgba(196,164,90,0.1));
+  border: 1px solid rgba(196,164,90,0.35);
+  backdrop-filter: blur(20px);
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(196,164,90,0.2); }
+  50% { box-shadow: 0 0 40px rgba(196,164,90,0.5); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes countdown {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+.fade-up {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.prayer-active {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
